@@ -11,6 +11,8 @@ External software used but not distributed:
 - Ultralytics (optional training tools): AGPL-3.0 or commercial license
 - ONNX Runtime (optional inference tools): MIT
 
-Model weights, dataset assets and framework implementations are not distributed.
+The source tree does not distribute model weights, dataset assets or framework
+implementations. Separate model archives in Releases retain their model metadata
+license (AGPL-3.0); see docs/models.md. Dataset assets are not redistributed.
 The verification report contains synthetic numerical results and model hashes,
 not model parameters or dataset samples.

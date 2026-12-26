@@ -1,0 +1,44 @@
+{
+  "release": "models-v0.1.0",
+  "scope": "model artifacts only; no dataset images or annotations",
+  "models": [
+    {
+      "asset": "coil-obb-routed-onnx.zip",
+      "role": "三分支路由 ONNX",
+      "bytes": 100380707,
+      "sha256": "cb78b75327c2821f98c3821403b48a2e2f48104a929212d05bf9e31243b27a08",
+      "files": [
+        {
+          "name": "model.onnx",
+          "bytes": 116956877,
+          "sha256": "149346fbf36948beaa6a3bfa81f75be1dd1c186d4bf9f73f76d64370fff8405d"
+        }
+      ],
+      "download_url": "https://github.com/cisyam555/yolo-obb-class-routing/releases/download/models-v0.1.0/coil-obb-routed-onnx.zip"
+    },
+    {
+      "asset": "coil-obb-baseline-pt-onnx.zip",
+      "role": "单模型 PyTorch 与 ONNX",
+      "bytes": 51581714,
+      "sha256": "be2ca968aee5c3b0918048e27955da8afabbaffef3c090e9fe45d3adf1194807",
+      "files": [
+        {
+          "name": "best.pt",
+          "bytes": 19795835,
+          "sha256": "5781f53b0ae04926076941b57a6cd6e5f0d36197aa5ede557bc4b1239f5c1cf0"
+        },
+        {
+          "name": "model.onnx",
+          "bytes": 38979530,
+          "sha256": "81ec879887e1d97a494ea78d4c4c16c3f8e9aa8d7e0adc9d21ea17c54aa6733f"
+        },
+        {
+          "name": "使用说明.md",
+          "bytes": 1056,
+          "sha256": "4356e3b6c3c0ee6cb6ab83ef2c1aece880c8ee675f1d5f83d6b2e81fa31b1762"
+        }
+      ],
+      "download_url": "https://github.com/cisyam555/yolo-obb-class-routing/releases/download/models-v0.1.0/coil-obb-baseline-pt-onnx.zip"
+    }
+  ]
+}

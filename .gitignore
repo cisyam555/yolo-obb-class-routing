@@ -10,3 +10,4 @@ data/
 *.pt
 *.onnx
 *.zip
+data.yaml

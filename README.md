@@ -18,6 +18,12 @@ with an industrial defect detection workflow, examples, tests and ONNX verificat
 | [验证报告](reports/onnx-routing.json) | 5 组合成输入的数值对照与环境信息 |
 | [数据配置示例](configs/data.example.yaml) | 六类目标的训练数据配置模板 |
 
+## 模型与数据
+
+- [下载模型与接口说明](docs/models.md)：三分支路由 ONNX、单模型 PT/ONNX、SHA-256 校验文件。
+- [模型 Releases](https://github.com/cisyam555/yolo-obb-class-routing/releases/tag/models-v0.1.0)。
+- [数据集官方入口与整理方法](docs/dataset.md)：训练图片 600 张、调参图片 100 张；按主办方要求获取和使用，仓库不重新分发原图与标注。
+
 ## 快速运行
 
 Python 3.10+，核心依赖只有 NumPy。
@@ -78,7 +84,7 @@ yolo export model=runs/obb/baseline/weights/best.pt format=onnx imgsz=640 batch=
 
 以上为训练起点，参数根据数据和显存调整。左右语义未核实时先关闭翻转增强。
 单模型导出命令不负责合成三分支 ONNX；路由库可以在三路解码后的预测上直接调用。
-数据集和模型权重由使用者自行准备，本项目提供方法、候选路由与对照工具。
+数据集通过[官方入口](docs/dataset.md)获取，项目模型可在 [Releases](https://github.com/cisyam555/yolo-obb-class-routing/releases/tag/models-v0.1.0) 下载。
 
 ## ONNX 路由一致性验证
 

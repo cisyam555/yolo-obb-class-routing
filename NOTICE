@@ -1,0 +1,16 @@
+Copyright 2026 cisyam555
+
+The NumPy routing implementation, tests and examples in this repository are
+provided under the Apache License 2.0. The corresponding RobotForge contribution:
+https://github.com/CGmoke/robot-forge/pull/9
+
+External software used but not distributed:
+- NumPy: BSD-3-Clause
+- pytest (optional tests): MIT
+- ONNX (optional verification): Apache-2.0
+- Ultralytics (optional training tools): AGPL-3.0 or commercial license
+- ONNX Runtime (optional inference tools): MIT
+
+Model weights, dataset assets and framework implementations are not distributed.
+The verification report contains synthetic numerical results and model hashes,
+not model parameters or dataset samples.

@@ -1,0 +1,12 @@
+# Copy to data.yaml and set the dataset root for your environment.
+# For OBB data, corresponding labels use: class x1 y1 x2 y2 x3 y3 x4 y4
+path: data/coil
+train: images/train
+val: images/val
+names:
+  0: Normal_Coil
+  1: Coil_displacement
+  2: Left_Pad_Stray_Copper
+  3: Right_Pad_Stray_Copper
+  4: Coil_Stray_Copper
+  5: Coil_missing
